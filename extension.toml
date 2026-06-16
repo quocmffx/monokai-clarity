@@ -1,0 +1,7 @@
+id = "monokai-clarity"
+name = "Monokai Clarity"
+version = "0.0.1"
+schema_version = 1
+authors = ["Quang Quoc <quangquoc666@gmail.com>"]
+description = "The clear Monokai: a high-contrast light + dark pair tuned for all-day readability (WCAG AA), keeping the original Monokai hues."
+repository = "https://github.com/quocmffx/monokai-clarity"
